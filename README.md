@@ -113,3 +113,7 @@ These entries do not require Sysinternals Suite. Each card shows its command and
 | Character Map | charmap.exe | Browse and copy special characters. |
 
 Some consoles are available only in particular Windows editions. Administrative changes made by these tools affect the system.
+
+## Screenshot
+
+<img width="1422" height="914" alt="imagen" src="https://github.com/user-attachments/assets/97eeb446-bd06-44fc-9b1e-376c450e4389" />
