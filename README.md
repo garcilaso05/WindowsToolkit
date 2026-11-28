@@ -25,7 +25,7 @@ Do not put the application files inside the Sysinternals Suite folder. The app i
 - Administrator approval when Windows displays the elevation prompt.
 - Microsoft Sysinternals Suite is optional. Its tools are discovered when the folder C:\SysinternalsSuite exists.
 
-## Install the optional Sysinternals Suite
+## Install Sysinternals Suite
 
 1. Open the official Microsoft downloads page: https://learn.microsoft.com/en-us/sysinternals/downloads/.
 2. Download “Sysinternals Suite”, the first download option.
